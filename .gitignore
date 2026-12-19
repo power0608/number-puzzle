@@ -1,0 +1,12 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+
+# 运行时数据（存档/统计，每台机器不同）
+*.dat
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
